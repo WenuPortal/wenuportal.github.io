@@ -1,28 +1,28 @@
 {
+ "version": "2.4.11",
+ "releaseDate": "26/11/2026",
+ "changelog": "Nuevo Catálogo Completo: 35.498 títulos para recorrer por letra, con las series y todas sus temporadas unidas, y búsqueda que también busca en vivo si un título no está en la lista.",
+ "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
+ "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.56/WenuTV-TV-LG.ipk",
+ "apk": {
   "version": "2.4.11",
-  "releaseDate": "26/11/2026",
-  "changelog": "Nuevo Catálogo Completo: 35.498 títulos para recorrer por letra, con las series y todas sus temporadas unidas, y búsqueda que también busca en vivo si un título no está en la lista.",
-  "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.56/WenuTV-TV-LG.ipk",
-  "apk": {
-    "version": "2.4.11",
-    "code": 255,
-    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
-    "notes": "Nuevo Catálogo Completo: 35.498 títulos para recorrer por letra, con las series y todas sus temporadas unidas, y búsqueda que también busca en vivo si un título no está en la lista."
-  },
-  "apk32": {
-    "version": "2.4.10",
-    "code": 235,
-    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk",
-    "notes": "Se reparó la conexión con el portal: la app vuelve a entrar y a cargar todo a cualquier hora, también en la mañana."
-  },
-  "tv": {
-    "version": "2.3.56",
-    "notes": "Cambiar de capítulo desde la ficha de una serie quedaba pegado en «Cambiando capítulo…»: la ficha marcaba el capítulo nuevo y detenía la reproducción, pero el arranque del capítulo elegido solo corría si la pantalla activa era la del reproductor, así que desde la ficha el cambio se descartaba en silencio y ningún capítulo nuevo llegaba a pedirse (el primero sí andaba porque entra por el reproductor). Ahora, al elegir un capítulo desde la ficha, la app pasa primero a la pantalla del reproductor y recién ahí resuelve y reproduce ese capítulo; el cambio de capítulo dentro del reproductor sigue igual que siempre."
-  },
-  "kodi": {
-    "version": "1.1.8",
-    "notes": "Se reparó la conexión con el portal: el addon vuelve a entrar y a cargar todo a cualquier hora, también en la mañana."
-  },
-  "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk"
+  "code": 255,
+  "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
+  "notes": "Nuevo Catálogo Completo: 35.498 títulos para recorrer por letra, con las series y todas sus temporadas unidas, y búsqueda que también busca en vivo si un título no está en la lista."
+ },
+ "apk32": {
+  "version": "2.4.10",
+  "code": 235,
+  "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk",
+  "notes": "Se reparó la conexión con el portal: la app vuelve a entrar y a cargar todo a cualquier hora, también en la mañana."
+ },
+ "tv": {
+  "version": "2.3.56",
+  "notes": "Cambiar de capítulo desde la ficha de una serie quedaba pegado en «Cambiando capítulo…»: la ficha marcaba el capítulo nuevo y detenía la reproducción, pero el arranque del capítulo elegido solo corría si la pantalla activa era la del reproductor, así que desde la ficha el cambio se descartaba en silencio y ningún capítulo nuevo llegaba a pedirse (el primero sí andaba porque entra por el reproductor). Ahora, al elegir un capítulo desde la ficha, la app pasa primero a la pantalla del reproductor y recién ahí resuelve y reproduce ese capítulo; el cambio de capítulo dentro del reproductor sigue igual que siempre."
+ },
+ "kodi": {
+  "version": "1.1.9",
+  "notes": "Se reparó el «instalación fallida» al instalar desde el repositorio: el addon ya no pide el módulo de cifrado externo que el repositorio oficial de Kodi dejó de ofrecer; el cifrado va incorporado en el propio addon, así que instala y se actualiza desde el repositorio en cualquier Kodi actual."
+ },
+ "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk"
 }
