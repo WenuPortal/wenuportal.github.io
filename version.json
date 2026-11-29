@@ -1,28 +1,28 @@
 {
- "version": "2.4.11",
- "releaseDate": "26/11/2026",
- "changelog": "Nuevo Catálogo Completo: 35.498 títulos para recorrer por letra, con las series y todas sus temporadas unidas, y búsqueda que también busca en vivo si un título no está en la lista.",
- "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
- "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.58/WenuTV-TV-LG.ipk",
- "apk": {
   "version": "2.4.11",
-  "code": 255,
-  "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
-  "notes": "Nuevo Catálogo Completo: 35.498 títulos para recorrer por letra, con las series y todas sus temporadas unidas, y búsqueda que también busca en vivo si un título no está en la lista."
- },
- "apk32": {
-  "version": "2.4.10",
-  "code": 235,
-  "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk",
-  "notes": "Se reparó la conexión con el portal: la app vuelve a entrar y a cargar todo a cualquier hora, también en la mañana."
- },
- "tv": {
-  "version": "2.3.58",
-  "notes": "Arreglo para las TVs LG antiguas (webOS 3.x, como la 55UJ6510): la app abría pero no cargaba nada, porque el servicio no lograba arrancar en esas TVs. Su Node es v0.12.2 y rechazaba dos funciones declaradas dentro de un bloque en modo estricto — el reintento de la señal en vivo de magis.js (que entró con el endurecimiento de red de la 2.3.55) y la función de cierre de la sonda de video de proxy.js — y sin el módulo principal el servicio no pedía canales ni catálogo. Ambas pasaron a expresión de función asignada, la forma que ese Node sí acepta, sin cambiar su lógica: el servicio vuelve a cargar y la app funciona completa en las TVs antiguas. En las TVs modernas el comportamiento no cambia."
- },
- "kodi": {
-  "version": "1.2.2",
-  "notes": "Arreglo de la descarga del Catálogo Completo en TVs con Kodi sobre webOS (como la LG C5): en la 1.2.1 el índice de 3 MB bajaba por el camino de flujo de la guía y la conexión caía a mitad de camino en las rutas de GitLab, así que la sección mostraba «No se pudo descargar el Catálogo Completo» (en el celular, con Kodi Android, sí funcionaba). Ahora el índice baja por la petición común del cliente HTTP, con reintentos, y suma dos espejos del mismo archivo antes que GitLab: la release «catalogo» de GitHub y la puerta de GitLab Pages, que lo sirve directo. Si todas las fuentes fallan, el aviso de error muestra la causa técnica. El vivo y la reproducción no cambian."
- },
- "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk"
+  "releaseDate": "26/11/2026",
+  "changelog": "Nuevo Catálogo Completo: 35.498 títulos para recorrer por letra, con las series y todas sus temporadas unidas, y búsqueda que también busca en vivo si un título no está en la lista.",
+  "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.58/WenuTV-TV-LG.ipk",
+  "apk": {
+    "version": "2.4.11",
+    "code": 255,
+    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
+    "notes": "Nuevo Catálogo Completo: 35.498 títulos para recorrer por letra, con las series y todas sus temporadas unidas, y búsqueda que también busca en vivo si un título no está en la lista."
+  },
+  "apk32": {
+    "version": "2.4.10",
+    "code": 235,
+    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk",
+    "notes": "Se reparó la conexión con el portal: la app vuelve a entrar y a cargar todo a cualquier hora, también en la mañana."
+  },
+  "tv": {
+    "version": "2.3.69",
+    "notes": "Canales en vivo sin congelamientos: el origen sirve varias copias desfasadas de la misma lista tras una sola IP; la guardia del servicio ahora sigue una sola copia — solo sirve los cuerpos que la continúan, deja las copias adelantadas como candidatas y retiene las atrasadas re-tirando la conexión — y si la copia seguida se detiene unos 8 segundos, adopta la mejor candidata una sola vez con discontinuidad, así el reproductor resincroniza sin congelarse ni retroceder de escena. Estrella de favoritos: al enfocarla se rellena dorada y se agranda, en la previa de la guía y en el panel de canales a pantalla completa (antes el foco llegaba pero no se veía ningún cambio). Guía: las píldoras ya no incluyen Deportes ni DirecTV / ESPN; la pantalla DEPORTES del menú sigue igual, con sus botones funcionando como siempre. Previa al abrir: ya no recorre canales durante la carga inicial — sintoniza una sola vez el último canal (o el seleccionado cuando la lista ya quedó estable) y las reconstrucciones por páginas no vuelven a sintonizar mientras ese canal siga presente. Lista de canales: barra fina de posición a la derecha que muestra en qué parte de la lista estás, con el tramo según la proporción visible del total; se mueve al bajar o subir con el control y se oculta si la lista completa cabe en pantalla."
+  },
+  "kodi": {
+    "version": "1.2.2",
+    "notes": "Arreglo de la descarga del Catálogo Completo en TVs con Kodi sobre webOS (como la LG C5): en la 1.2.1 el índice de 3 MB bajaba por el camino de flujo de la guía y la conexión caía a mitad de camino en las rutas de GitLab, así que la sección mostraba «No se pudo descargar el Catálogo Completo» (en el celular, con Kodi Android, sí funcionaba). Ahora el índice baja por la petición común del cliente HTTP, con reintentos, y suma dos espejos del mismo archivo antes que GitLab: la release «catalogo» de GitHub y la puerta de GitLab Pages, que lo sirve directo. Si todas las fuentes fallan, el aviso de error muestra la causa técnica. El vivo y la reproducción no cambian."
+  },
+  "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk"
 }
