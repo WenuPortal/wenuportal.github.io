@@ -3,7 +3,7 @@
   "releaseDate": "26/11/2026",
   "changelog": "Nuevo Catálogo Completo: 35.498 títulos para recorrer por letra, con las series y todas sus temporadas unidas, y búsqueda que también busca en vivo si un título no está en la lista.",
   "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.55/WenuTV-TV-LG.ipk",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.56/WenuTV-TV-LG.ipk",
   "apk": {
     "version": "2.4.11",
     "code": 255,
@@ -17,8 +17,8 @@
     "notes": "Se reparó la conexión con el portal: la app vuelve a entrar y a cargar todo a cualquier hora, también en la mañana."
   },
   "tv": {
-    "version": "2.3.55",
-    "notes": "Deportes: las categorías Wenu · DirecTV/ESPN · Mundo · ★ no aparecían al entrar cuando el catálogo ya había terminado de cargar — al aplicar el catálogo la pantalla principal se reconstruye y la tira de la guía nace de nuevo, pero los botones quedaban registrados en la tira anterior y no se volvían a crear; ahora se re-registran en la tira vigente cada vez que la guía se construye, y aparecen siempre. Aguante ante cortes de internet del proveedor (el mismo endurecimiento probado en el celular): cuando el proveedor rechaza conexiones nuevas por ratos, las llamadas de datos ya no fallan al instante — esperan y reintentan a los 4, 10 y 20 segundos — y la señal de los canales, si no contesta por un corte de conexión, espera 3 y 8 segundos antes de darse por caída. Solo actúa ante cortes de conexión (sin respuesta): las respuestas del portal no se reintentan, la sesión y la cuenta no se tocan, y con la red sana el comportamiento no cambia. En los ratos malos la app carga tarde pero sola, sin reiniciarla."
+    "version": "2.3.56",
+    "notes": "Cambiar de capítulo desde la ficha de una serie quedaba pegado en «Cambiando capítulo…»: la ficha marcaba el capítulo nuevo y detenía la reproducción, pero el arranque del capítulo elegido solo corría si la pantalla activa era la del reproductor, así que desde la ficha el cambio se descartaba en silencio y ningún capítulo nuevo llegaba a pedirse (el primero sí andaba porque entra por el reproductor). Ahora, al elegir un capítulo desde la ficha, la app pasa primero a la pantalla del reproductor y recién ahí resuelve y reproduce ese capítulo; el cambio de capítulo dentro del reproductor sigue igual que siempre."
   },
   "kodi": {
     "version": "1.1.8",

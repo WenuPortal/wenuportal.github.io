@@ -1,8 +1,8 @@
 {
-  "changelog": "Deportes: las categorías Wenu · DirecTV/ESPN · Mundo · ★ no aparecían al entrar cuando el catálogo ya había terminado de cargar — al aplicar el catálogo la pantalla principal se reconstruye y la tira de la guía nace de nuevo, pero los botones quedaban registrados en la tira anterior y no se volvían a crear; ahora se re-registran en la tira vigente cada vez que la guía se construye, y aparecen siempre. Aguante ante cortes de internet del proveedor (el mismo endurecimiento probado en el celular): cuando el proveedor rechaza conexiones nuevas por ratos, las llamadas de datos ya no fallan al instante — esperan y reintentan a los 4, 10 y 20 segundos — y la señal de los canales, si no contesta por un corte de conexión, espera 3 y 8 segundos antes de darse por caída. Solo actúa ante cortes de conexión (sin respuesta): las respuestas del portal no se reintentan, la sesión y la cuenta no se tocan, y con la red sana el comportamiento no cambia. En los ratos malos la app carga tarde pero sola, sin reiniciarla.",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.55/WenuTV-TV-LG.ipk",
+  "changelog": "Cambiar de capítulo desde la ficha de una serie quedaba pegado en «Cambiando capítulo…»: la ficha marcaba el capítulo nuevo y detenía la reproducción, pero el arranque del capítulo elegido solo corría si la pantalla activa era la del reproductor, así que desde la ficha el cambio se descartaba en silencio y ningún capítulo nuevo llegaba a pedirse (el primero sí andaba porque entra por el reproductor). Ahora, al elegir un capítulo desde la ficha, la app pasa primero a la pantalla del reproductor y recién ahí resuelve y reproduce ese capítulo; el cambio de capítulo dentro del reproductor sigue igual que siempre.",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.56/WenuTV-TV-LG.ipk",
   "releaseDate": "28/11/2026",
-  "sha256": "284dcaafd2ee676398a399082bff5dcd03b1340806ff405e34677bb344dea1c6",
-  "size": 6281788,
-  "version": "2.3.55"
+  "sha256": "51a753a10d64d6eee70e30563fe516b8269b7c189b6404f2faa1b6c3e9ec65c2",
+  "size": 6281944,
+  "version": "2.3.56"
 }
