@@ -21,8 +21,8 @@
   "notes": "Cambiar de capítulo desde la ficha de una serie quedaba pegado en «Cambiando capítulo…»: la ficha marcaba el capítulo nuevo y detenía la reproducción, pero el arranque del capítulo elegido solo corría si la pantalla activa era la del reproductor, así que desde la ficha el cambio se descartaba en silencio y ningún capítulo nuevo llegaba a pedirse (el primero sí andaba porque entra por el reproductor). Ahora, al elegir un capítulo desde la ficha, la app pasa primero a la pantalla del reproductor y recién ahí resuelve y reproduce ese capítulo; el cambio de capítulo dentro del reproductor sigue igual que siempre."
  },
  "kodi": {
-  "version": "1.1.9",
-  "notes": "Se reparó el «instalación fallida» al instalar desde el repositorio: el addon ya no pide el módulo de cifrado externo que el repositorio oficial de Kodi dejó de ofrecer; el cifrado va incorporado en el propio addon, así que instala y se actualiza desde el repositorio en cualquier Kodi actual."
+  "version": "1.2.0",
+  "notes": "Arreglo del vivo en Kodi 22 (TV LG y equipos con ffmpeg moderno): los pedazos de la señal en vivo que sirve el relé local ahora llevan su extensión real (.ts, o .m3u8 cuando el destino es otro manifiesto), porque el ffmpeg de Kodi 22 rechazaba los segmentos sin extensión y el canal daba «error de reproducción» aunque la señal estaba buena. Las películas no cambian, porque no usan ese camino. Con esto los canales del portal y los de listas M3U vuelven a reproducir también en el Kodi nuevo."
  },
  "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk"
 }
