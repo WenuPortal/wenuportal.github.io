@@ -1,8 +1,8 @@
 {
-  "changelog": "Cambiar de capítulo desde la ficha de una serie quedaba pegado en «Cambiando capítulo…»: la ficha marcaba el capítulo nuevo y detenía la reproducción, pero el arranque del capítulo elegido solo corría si la pantalla activa era la del reproductor, así que desde la ficha el cambio se descartaba en silencio y ningún capítulo nuevo llegaba a pedirse (el primero sí andaba porque entra por el reproductor). Ahora, al elegir un capítulo desde la ficha, la app pasa primero a la pantalla del reproductor y recién ahí resuelve y reproduce ese capítulo; el cambio de capítulo dentro del reproductor sigue igual que siempre.",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.56/WenuTV-TV-LG.ipk",
-  "releaseDate": "28/11/2026",
-  "sha256": "51a753a10d64d6eee70e30563fe516b8269b7c189b6404f2faa1b6c3e9ec65c2",
-  "size": 6281944,
-  "version": "2.3.56"
+  "changelog": "Arreglo para las TVs LG antiguas (webOS 3.x, como la 55UJ6510): la app abría pero no cargaba nada, porque el servicio no lograba arrancar en esas TVs. Su Node es v0.12.2 y rechazaba dos funciones declaradas dentro de un bloque en modo estricto — el reintento de la señal en vivo de magis.js (que entró con el endurecimiento de red de la 2.3.55) y la función de cierre de la sonda de video de proxy.js — y sin el módulo principal el servicio no pedía canales ni catálogo. Ambas pasaron a expresión de función asignada, la forma que ese Node sí acepta, sin cambiar su lógica: el servicio vuelve a cargar y la app funciona completa en las TVs antiguas. En las TVs modernas el comportamiento no cambia.",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.58/WenuTV-TV-LG.ipk",
+  "releaseDate": "29/11/2026",
+  "sha256": "33c48970c2275c79f4773b69cc84688269e001e193e4534dbca3e6c8bf2099ae",
+  "size": 6282156,
+  "version": "2.3.58"
 }

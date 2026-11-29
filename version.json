@@ -3,7 +3,7 @@
  "releaseDate": "26/11/2026",
  "changelog": "Nuevo Catálogo Completo: 35.498 títulos para recorrer por letra, con las series y todas sus temporadas unidas, y búsqueda que también busca en vivo si un título no está en la lista.",
  "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
- "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.56/WenuTV-TV-LG.ipk",
+ "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.58/WenuTV-TV-LG.ipk",
  "apk": {
   "version": "2.4.11",
   "code": 255,
@@ -17,12 +17,12 @@
   "notes": "Se reparó la conexión con el portal: la app vuelve a entrar y a cargar todo a cualquier hora, también en la mañana."
  },
  "tv": {
-  "version": "2.3.56",
-  "notes": "Cambiar de capítulo desde la ficha de una serie quedaba pegado en «Cambiando capítulo…»: la ficha marcaba el capítulo nuevo y detenía la reproducción, pero el arranque del capítulo elegido solo corría si la pantalla activa era la del reproductor, así que desde la ficha el cambio se descartaba en silencio y ningún capítulo nuevo llegaba a pedirse (el primero sí andaba porque entra por el reproductor). Ahora, al elegir un capítulo desde la ficha, la app pasa primero a la pantalla del reproductor y recién ahí resuelve y reproduce ese capítulo; el cambio de capítulo dentro del reproductor sigue igual que siempre."
+  "version": "2.3.58",
+  "notes": "Arreglo para las TVs LG antiguas (webOS 3.x, como la 55UJ6510): la app abría pero no cargaba nada, porque el servicio no lograba arrancar en esas TVs. Su Node es v0.12.2 y rechazaba dos funciones declaradas dentro de un bloque en modo estricto — el reintento de la señal en vivo de magis.js (que entró con el endurecimiento de red de la 2.3.55) y la función de cierre de la sonda de video de proxy.js — y sin el módulo principal el servicio no pedía canales ni catálogo. Ambas pasaron a expresión de función asignada, la forma que ese Node sí acepta, sin cambiar su lógica: el servicio vuelve a cargar y la app funciona completa en las TVs antiguas. En las TVs modernas el comportamiento no cambia."
  },
  "kodi": {
-  "version": "1.2.0",
-  "notes": "Arreglo del vivo en Kodi 22 (TV LG y equipos con ffmpeg moderno): los pedazos de la señal en vivo que sirve el relé local ahora llevan su extensión real (.ts, o .m3u8 cuando el destino es otro manifiesto), porque el ffmpeg de Kodi 22 rechazaba los segmentos sin extensión y el canal daba «error de reproducción» aunque la señal estaba buena. Las películas no cambian, porque no usan ese camino. Con esto los canales del portal y los de listas M3U vuelven a reproducir también en el Kodi nuevo."
+  "version": "1.2.1",
+  "notes": "Nueva sección «Catálogo Completo»: el addon suma el índice cosechado del portal, con 35.498 títulos distintos (24.804 películas y 10.694 series), para recorrerlo por tipo (Películas, Series o todo junto) y por letra, en páginas de 50, con un buscador propio que filtra el índice en el equipo, sin llamar al portal. Las series aparecen unidas en una sola tarjeta por título y al abrirlas entran a la ficha normal del portal, con todas sus temporadas. El índice (catalogo.json.gz, de la rama «catalogo» de GitLab) se descarga recién al entrar a la sección, queda guardado en el perfil del addon y solo se vuelve a bajar si la cosecha cambia de versión. El vivo y la reproducción no cambian."
  },
  "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk"
 }
