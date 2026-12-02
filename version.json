@@ -1,14 +1,14 @@
 {
   "version": "2.4.11",
   "releaseDate": "02/12/2026",
-  "changelog": "Nueva sección «Recomendadas hoy»: 12 títulos del día, películas y series.\n«Novedades» muestra los estrenos desde el inicio.\nPastilla «Película» o «Serie» en todas las portadas.\nFuentes 1 y 2 para elegir la copia de cada título.\nSi una copia no parte, la app prueba sola la siguiente.\nReserva propia de sesión, por si la sesión principal cae.\nBorrar títulos del Historial de a uno.\nVentana «Ajuste de reproducir» más clara y sin filas cortadas.\nSinopsis expandida sin cuadro ni espacios en blanco.\n«Quizás te guste» solo con títulos del mismo tipo.\nGéneros en español en toda la app.\nAl girar el teléfono, las grillas se acomodan sin perder tu lugar.\nEn el reproductor, deslizar a la derecha adelanta y a la izquierda retrocede.",
+  "changelog": "Nueva sección «Recomendadas hoy»\n«Novedades» con los estrenos desde el inicio\nPastilla «Película» y «Serie» en las portadas\nSinopsis sin el espacio en blanco\nBorrar del Historial de a un título\n«Quizás te guste» del mismo tipo\nAjuste de reproducir y subtítulos mejorados\nSesión más estable y reintentos de red\nFuentes de reproducción en películas",
   "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
   "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.58/WenuTV-TV-LG.ipk",
   "apk": {
     "version": "2.4.11",
     "code": 272,
     "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.11/WenuTV-Android.apk",
-    "notes": "Nueva sección «Recomendadas hoy»: 12 títulos del día, películas y series.\n«Novedades» muestra los estrenos desde el inicio.\nPastilla «Película» o «Serie» en todas las portadas.\nFuentes 1 y 2 para elegir la copia de cada título.\nSi una copia no parte, la app prueba sola la siguiente.\nReserva propia de sesión, por si la sesión principal cae.\nBorrar títulos del Historial de a uno.\nVentana «Ajuste de reproducir» más clara y sin filas cortadas.\nSinopsis expandida sin cuadro ni espacios en blanco.\n«Quizás te guste» solo con títulos del mismo tipo.\nGéneros en español en toda la app.\nAl girar el teléfono, las grillas se acomodan sin perder tu lugar.\nEn el reproductor, deslizar a la derecha adelanta y a la izquierda retrocede."
+    "notes": "Nueva sección «Recomendadas hoy»\n«Novedades» con los estrenos desde el inicio\nPastilla «Película» y «Serie» en las portadas\nSinopsis sin el espacio en blanco\nBorrar del Historial de a un título\n«Quizás te guste» del mismo tipo\nAjuste de reproducir y subtítulos mejorados\nSesión más estable y reintentos de red\nFuentes de reproducción en películas"
   },
   "apk32": {
     "version": "2.4.10",
