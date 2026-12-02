@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-02",
+  "grupoDirectvEspn": {
+    "id": "directv_espn",
+    "nombre": "DirecTV Sports y ESPN",
+    "desc": "DSports (1, 2, +), ON DIRECTV, ESPN (1 a 7, Premium, México 1 a 5), TyC Sports, TUDN, Fox Sports y señales de Estados Unidos y Brasil",
+    "canales": [
+      {
+        "nombre": "DSports / DirecTV Sports",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",
+        "tipo": "tvplus",
+        "codigo": "directvsports",
+        "pagina": "directv-sports-en-vivo.php"
+      },
+      {
+        "nombre": "DSports 2",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png",
+        "tipo": "tvplus",
+        "codigo": "directvsports2",
+        "pagina": "directv-sports-2-en-vivo.php"
+      },
+      {
+        "nombre": "DSports +",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",
+        "tipo": "tvplus",
+        "codigo": "directvsportsplus",
+        "pagina": "directv-sports-plus-en-vivo.php"
+      },
+      {
+        "nombre": "ON DIRECTV HD",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",
+        "tipo": "portal",
+        "channelCode": "cyx_61366620180839483689757919"
+      },
+      {
+        "nombre": "ESPN",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn",
+        "pagina": "espn-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN 2",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn2",
+        "pagina": "espn-2-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN 3",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn3",
+        "pagina": "espn-3-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN 4",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn4",
+        "pagina": "espn-4-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN 5",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn5",
+        "pagina": "espn-5-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN 6",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn6",
+        "pagina": "espn-6-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN 7",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn7",
+        "pagina": "espn-7-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN Premium",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espnpremiumlat",
+        "pagina": "espn-premium-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN México",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espnmexico",
+        "pagina": "espn-mexico-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN 2 México",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn2mexico",
+        "pagina": "espn-2-mexico-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN 3 México",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn3mexico",
+        "pagina": "espn-3-mexico-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN 4 México",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn4mexico",
+        "pagina": "espn-4-mexico-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN 5 México",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "tipo": "tvplus",
+        "codigo": "espn5mexico",
+        "pagina": "espn-5-mexico-en-vivo.php"
+      },
+      {
+        "nombre": "TyC Sports",
+        "logo": "",
+        "tipo": "tvplus",
+        "codigo": "tycsports",
+        "pagina": "tyc-sports-en-vivo.php"
+      },
+      {
+        "nombre": "TUDN",
+        "logo": "",
+        "tipo": "tvplus",
+        "codigo": "tudn",
+        "pagina": "tudn-en-vivo.php"
+      },
+      {
+        "nombre": "Fox Sports",
+        "logo": "",
+        "tipo": "tvplus",
+        "codigo": "foxsports",
+        "pagina": "fox-sports-en-vivo.php"
+      },
+      {
+        "nombre": "ESPN (Estados Unidos) HD",
+        "logo": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
+        "tipo": "directa",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "nombre": "ESPN 2 (Estados Unidos) HD",
+        "logo": "https://i.imgur.com/00tsvjE.png",
+        "tipo": "directa",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
+      },
+      {
+        "nombre": "ESPNU (Estados Unidos) HD",
+        "logo": "https://i.imgur.com/HiBrysh.png",
+        "tipo": "directa",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8"
+      },
+      {
+        "nombre": "ESPN Brasil",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "tipo": "directa",
+        "url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
+      },
+      {
+        "nombre": "ESPN 3 Brasil",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "tipo": "directa",
+        "url": "http://181.78.197.59:8000/play/a081/index.m3u8"
+      },
+      {
+        "nombre": "ESPN 4 Brasil",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+        "tipo": "directa",
+        "url": "http://181.78.197.59:8000/play/a07n/index.m3u8"
+      },
+      {
+        "nombre": "ESPN 8: The Ocho",
+        "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
+        "tipo": "directa",
+        "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8"
+      }
+    ]
+  },
+  "listas": [
+    {
+      "id": "cl_tv",
+      "nombre": "Chile - Señal Abierta y Nacionales",
+      "url": "https://iptv-org.github.io/iptv/countries/cl.m3u",
+      "desc": "211 canales de Chile: TVN, Canal 13, Mega, La Red, TV Chile, 13C, regionales"
+    },
+    {
+      "id": "es_tdt",
+      "nombre": "España - Canales Nacionales y TDT",
+      "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
+      "desc": "320+ canales: La 1, La 2, Antena 3, Telecinco, laSexta, autonómicas"
+    },
+    {
+      "id": "latam_spa",
+      "nombre": "Latinoamérica y Deportes (Hispano)",
+      "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+      "desc": "Canales en español de Colombia, México, Argentina, Chile y Perú"
+    },
+    {
+      "id": "sports_iptv",
+      "nombre": "Deportes Internacionales",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+      "desc": "Transmisiones deportivas y canales de competiciones"
+    },
+    {
+      "id": "movies_iptv",
+      "nombre": "Cine y Series 24/7",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+      "desc": "Cine clásico, cine de acción y canales continuos de series"
+    }
+  ],
+  "rescates": {
+    "dsports": "directvsports",
+    "directv sports": "directvsports",
+    "dsports 2": "directvsports2",
+    "directv sports 2": "directvsports2",
+    "dsports +": "directvsportsplus",
+    "directv sports +": "directvsportsplus",
+    "dsports plus": "directvsportsplus"
+  }
+}
