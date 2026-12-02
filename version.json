@@ -1,20 +1,20 @@
 {
-  "version": "2.4.12",
+  "version": "2.4.13",
   "releaseDate": "02/12/2026",
-  "changelog": "Nueva sección «Recomendadas hoy»\n«Novedades» con los estrenos desde el inicio\nPastilla «Película» y «Serie» en las portadas\nSinopsis sin el espacio en blanco\nBorrar del Historial de a un título\n«Quizás te guste» del mismo tipo\nAjuste de reproducir y subtítulos mejorados\nSesión más estable y reintentos de red\nFuentes de reproducción en películas",
-  "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.12/WenuTV-Android.apk",
+  "changelog": "Canales en vivo más estables · El canal se recupera solo si se pega · La señal ya no retrocede ni se corta · Cambio de canal más rápido en el TV Box · Secciones del catálogo completas · Corrección de Anime e Infantil",
+  "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.13/WenuTV-Android.apk",
   "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.77/WenuTV-TV-LG.ipk",
   "apk": {
-    "version": "2.4.12",
-    "code": 273,
-    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.12/WenuTV-Android.apk",
-    "notes": "Nueva sección «Recomendadas hoy»\n«Novedades» con los estrenos desde el inicio\nPastilla «Película» y «Serie» en las portadas\nSinopsis sin el espacio en blanco\nBorrar del Historial de a un título\n«Quizás te guste» del mismo tipo\nAjuste de reproducir y subtítulos mejorados\nSesión más estable y reintentos de red\nFuentes de reproducción en películas"
+    "version": "2.4.13",
+    "code": 277,
+    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.13/WenuTV-Android.apk",
+    "notes": "Canales en vivo más estables · El canal se recupera solo si se pega · La señal ya no retrocede ni se corta · Cambio de canal más rápido en el TV Box · Secciones del catálogo completas · Corrección de Anime e Infantil"
   },
   "apk32": {
-    "version": "2.4.12",
-    "code": 274,
-    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.12/WenuTV-Android-TV.apk",
-    "notes": "Nueva sección «Catálogo Completo» con 35.498 títulos\nNueva sección «Recomendadas hoy»\n«Novedades» con los estrenos desde el inicio\nPastilla «Película» y «Serie» en las portadas\nSinopsis sin el espacio en blanco\nBorrar del Historial de a un título\n«Quizás te guste» del mismo tipo\nAjuste de reproducir y subtítulos mejorados\nSesión más estable y reintentos de red\nFuentes de reproducción en películas"
+    "version": "2.4.13",
+    "code": 278,
+    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.13/WenuTV-Android-TV.apk",
+    "notes": "Canales en vivo más estables · El canal se recupera solo si se pega · La señal ya no retrocede ni se corta · Cambio de canal más rápido en el TV Box · Secciones del catálogo completas · Corrección de Anime e Infantil"
   },
   "tv": {
     "version": "2.3.77",
@@ -24,5 +24,5 @@
     "version": "1.2.2",
     "notes": "Arreglo de la descarga del Catálogo Completo en TVs con Kodi sobre webOS (como la LG C5): en la 1.2.1 el índice de 3 MB bajaba por el camino de flujo de la guía y la conexión caía a mitad de camino en las rutas de GitLab, así que la sección mostraba «No se pudo descargar el Catálogo Completo» (en el celular, con Kodi Android, sí funcionaba). Ahora el índice baja por la petición común del cliente HTTP, con reintentos, y suma dos espejos del mismo archivo antes que GitLab: la release «catalogo» de GitHub y la puerta de GitLab Pages, que lo sirve directo. Si todas las fuentes fallan, el aviso de error muestra la causa técnica. El vivo y la reproducción no cambian."
   },
-  "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk"
+  "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.13/WenuTV-Android-TV.apk"
 }
