@@ -38,49 +38,77 @@
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "tipo": "tvplus",
         "codigo": "espn",
-        "pagina": "espn-en-vivo.php"
+        "pagina": "espn-en-vivo.php",
+        "epg": {
+          "fuente": "CL1",
+          "id": "Canal.ESPN.(Chile).cl"
+        }
       },
       {
         "nombre": "ESPN 2",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
         "tipo": "tvplus",
         "codigo": "espn2",
-        "pagina": "espn-2-en-vivo.php"
+        "pagina": "espn-2-en-vivo.php",
+        "epg": {
+          "fuente": "CL1",
+          "id": "Canal.ESPN.2.(Chile).cl"
+        }
       },
       {
         "nombre": "ESPN 3",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "tipo": "tvplus",
         "codigo": "espn3",
-        "pagina": "espn-3-en-vivo.php"
+        "pagina": "espn-3-en-vivo.php",
+        "epg": {
+          "fuente": "CL1",
+          "id": "Canal.ESPN.3.(Chile).cl"
+        }
       },
       {
         "nombre": "ESPN 4",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
         "tipo": "tvplus",
         "codigo": "espn4",
-        "pagina": "espn-4-en-vivo.php"
+        "pagina": "espn-4-en-vivo.php",
+        "epg": {
+          "fuente": "CO1",
+          "id": "ESPN.4.co"
+        }
       },
       {
         "nombre": "ESPN 5",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "tipo": "tvplus",
         "codigo": "espn5",
-        "pagina": "espn-5-en-vivo.php"
+        "pagina": "espn-5-en-vivo.php",
+        "epg": {
+          "fuente": "CO1",
+          "id": "ESPN.5.co"
+        }
       },
       {
         "nombre": "ESPN 6",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "tipo": "tvplus",
         "codigo": "espn6",
-        "pagina": "espn-6-en-vivo.php"
+        "pagina": "espn-6-en-vivo.php",
+        "epg": {
+          "fuente": "CO1",
+          "id": "ESPN.6.HD.co"
+        }
       },
       {
         "nombre": "ESPN 7",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "tipo": "tvplus",
         "codigo": "espn7",
-        "pagina": "espn-7-en-vivo.php"
+        "pagina": "espn-7-en-vivo.php",
+        "epg": {
+          "fuente": "CO1",
+          "id": "ESPN.7.HD.co"
+        }
       },
       {
         "nombre": "ESPN Premium",
@@ -94,21 +122,33 @@
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "tipo": "tvplus",
         "codigo": "espnmexico",
-        "pagina": "espn-mexico-en-vivo.php"
+        "pagina": "espn-mexico-en-vivo.php",
+        "epg": {
+          "fuente": "MX1",
+          "id": "ESPN.MX.mx"
+        }
       },
       {
         "nombre": "ESPN 2 México",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
         "tipo": "tvplus",
         "codigo": "espn2mexico",
-        "pagina": "espn-2-mexico-en-vivo.php"
+        "pagina": "espn-2-mexico-en-vivo.php",
+        "epg": {
+          "fuente": "MX1",
+          "id": "ESPN.2.mx"
+        }
       },
       {
         "nombre": "ESPN 3 México",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "tipo": "tvplus",
         "codigo": "espn3mexico",
-        "pagina": "espn-3-mexico-en-vivo.php"
+        "pagina": "espn-3-mexico-en-vivo.php",
+        "epg": {
+          "fuente": "MX1",
+          "id": "ESPN.3.mx"
+        }
       },
       {
         "nombre": "ESPN 4 México",
@@ -122,70 +162,114 @@
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "tipo": "tvplus",
         "codigo": "espn5mexico",
-        "pagina": "espn-5-mexico-en-vivo.php"
+        "pagina": "espn-5-mexico-en-vivo.php",
+        "epg": {
+          "fuente": "MX1",
+          "id": "ESPN.5.mx"
+        }
       },
       {
         "nombre": "TyC Sports",
         "logo": "",
         "tipo": "tvplus",
         "codigo": "tycsports",
-        "pagina": "tyc-sports-en-vivo.php"
+        "pagina": "tyc-sports-en-vivo.php",
+        "epg": {
+          "fuente": "AR1",
+          "id": "Canal.TyC.Sports.ar"
+        }
       },
       {
         "nombre": "TUDN",
         "logo": "",
         "tipo": "tvplus",
         "codigo": "tudn",
-        "pagina": "tudn-en-vivo.php"
+        "pagina": "tudn-en-vivo.php",
+        "epg": {
+          "fuente": "MX1",
+          "id": "Canal.TUDN.(México).mx"
+        }
       },
       {
         "nombre": "Fox Sports",
         "logo": "",
         "tipo": "tvplus",
         "codigo": "foxsports",
-        "pagina": "fox-sports-en-vivo.php"
+        "pagina": "fox-sports-en-vivo.php",
+        "epg": {
+          "fuente": "MX1",
+          "id": "Canal.Fox.Sports.(México).mx"
+        }
       },
       {
         "nombre": "ESPN (Estados Unidos) HD",
         "logo": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
         "tipo": "directa",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+        "epg": {
+          "fuente": "US2",
+          "id": "ESPN.HD.us2"
+        }
       },
       {
         "nombre": "ESPN 2 (Estados Unidos) HD",
         "logo": "https://i.imgur.com/00tsvjE.png",
         "tipo": "directa",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
+        "epg": {
+          "fuente": "US2",
+          "id": "ESPN2.HD.us2"
+        }
       },
       {
         "nombre": "ESPNU (Estados Unidos) HD",
         "logo": "https://i.imgur.com/HiBrysh.png",
         "tipo": "directa",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8"
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
+        "epg": {
+          "fuente": "US2",
+          "id": "ESPNU.HD.us2"
+        }
       },
       {
         "nombre": "ESPN Brasil",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "tipo": "directa",
-        "url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
+        "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
+        "epg": {
+          "fuente": "BR2",
+          "id": "ESPN.br"
+        }
       },
       {
         "nombre": "ESPN 3 Brasil",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "tipo": "directa",
-        "url": "http://181.78.197.59:8000/play/a081/index.m3u8"
+        "url": "http://181.78.197.59:8000/play/a081/index.m3u8",
+        "epg": {
+          "fuente": "BR2",
+          "id": "ESPN.3.br"
+        }
       },
       {
         "nombre": "ESPN 4 Brasil",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
         "tipo": "directa",
-        "url": "http://181.78.197.59:8000/play/a07n/index.m3u8"
+        "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
+        "epg": {
+          "fuente": "BR2",
+          "id": "ESPN.4.br"
+        }
       },
       {
         "nombre": "ESPN 8: The Ocho",
         "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
         "tipo": "directa",
-        "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8"
+        "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8",
+        "epg": {
+          "fuente": "US2",
+          "id": "ESPN8.The.Ocho.us2"
+        }
       }
     ]
   },
