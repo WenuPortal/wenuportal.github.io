@@ -11,10 +11,10 @@
     "notes": "Nueva sección «Recomendadas hoy»\n«Novedades» con los estrenos desde el inicio\nPastilla «Película» y «Serie» en las portadas\nSinopsis sin el espacio en blanco\nBorrar del Historial de a un título\n«Quizás te guste» del mismo tipo\nAjuste de reproducir y subtítulos mejorados\nSesión más estable y reintentos de red\nFuentes de reproducción en películas"
   },
   "apk32": {
-    "version": "2.4.10",
-    "code": 235,
-    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.10/WenuTV-Android-TV.apk",
-    "notes": "Se reparó la conexión con el portal: la app vuelve a entrar y a cargar todo a cualquier hora, también en la mañana."
+    "version": "2.4.12",
+    "code": 274,
+    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.12/WenuTV-Android-TV.apk",
+    "notes": "Nueva sección «Catálogo Completo» con 35.498 títulos\nNueva sección «Recomendadas hoy»\n«Novedades» con los estrenos desde el inicio\nPastilla «Película» y «Serie» en las portadas\nSinopsis sin el espacio en blanco\nBorrar del Historial de a un título\n«Quizás te guste» del mismo tipo\nAjuste de reproducir y subtítulos mejorados\nSesión más estable y reintentos de red\nFuentes de reproducción en películas"
   },
   "tv": {
     "version": "2.3.77",
