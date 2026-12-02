@@ -3,7 +3,7 @@
   "releaseDate": "02/12/2026",
   "changelog": "Nueva sección «Recomendadas hoy»\n«Novedades» con los estrenos desde el inicio\nPastilla «Película» y «Serie» en las portadas\nSinopsis sin el espacio en blanco\nBorrar del Historial de a un título\n«Quizás te guste» del mismo tipo\nAjuste de reproducir y subtítulos mejorados\nSesión más estable y reintentos de red\nFuentes de reproducción en películas",
   "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.12/WenuTV-Android.apk",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.58/WenuTV-TV-LG.ipk",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.77/WenuTV-TV-LG.ipk",
   "apk": {
     "version": "2.4.12",
     "code": 273,
@@ -17,8 +17,8 @@
     "notes": "Se reparó la conexión con el portal: la app vuelve a entrar y a cargar todo a cualquier hora, también en la mañana."
   },
   "tv": {
-    "version": "2.3.76",
-    "notes": "La previa ya no muere al asentarse: al terminar el refresco del catálogo, la reconstrucción del inicio movía el elemento de video de la previa a un contenedor nuevo y en webOS eso destruye la reproducción en silencio, dejando el logo sobre fondo azul aunque el servicio siguiera avanzando; ahora la reconstrucción conserva intacta la página en vivo mientras la previa suene y, como red de seguridad, el guardián rescata con una re-sintonía completa ante una muerte silenciosa. Vivo con una sola conexión por canal: el sondeo del servicio mantiene una conexión persistente por canal y pide la lista siempre por ella, así se sigue siempre la misma copia del origen y desaparecen los cortes que producían los re-tiros de conexión; si lo que trae la conexión deja de continuar unos 8 segundos, se adopta otra copia una sola vez con discontinuidad, y solo si la conexión muere se abre otra. Barra de posición de la lista de canales (10 px) repuesta tras cada reconstrucción de la lista: queda visible siempre que la lista no quepa completa en pantalla — antes se veía solo a veces, porque las reconstrucciones la borraban y nadie la volvía a agregar. Series: la posición se guarda etiquetada con el capítulo realmente visto (antes, al cambiar de capítulo, quedaba pegada al capítulo nuevo), la tarjeta del Historial rotula la temporada real buscando el capítulo guardado en todas las temporadas de la serie, y al abrir una serie la preselección del capítulo guardado se resuelve antes de la primera carga — una sola carga, la correcta, sin pasar por la temporada por defecto — y la ventana de retoma ya no puede dejar el foco atrapado al reconstruirse la ficha."
+    "version": "2.3.77",
+    "notes": "Versión de mantenimiento: misma app 2.3.76, empaquetado renovado\nSin cambios visibles: todo lo de la 2.3.76 sigue igual"
   },
   "kodi": {
     "version": "1.2.2",

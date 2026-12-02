@@ -1,8 +1,8 @@
 {
-  "changelog": "La previa ya no muere al asentarse: al terminar el refresco del catálogo, la reconstrucción del inicio movía el elemento de video de la previa a un contenedor nuevo y en webOS eso destruye la reproducción en silencio, dejando el logo sobre fondo azul aunque el servicio siguiera avanzando; ahora la reconstrucción conserva intacta la página en vivo mientras la previa suene y, como red de seguridad, el guardián rescata con una re-sintonía completa ante una muerte silenciosa. Vivo con una sola conexión por canal: el sondeo del servicio mantiene una conexión persistente por canal y pide la lista siempre por ella, así se sigue siempre la misma copia del origen y desaparecen los cortes que producían los re-tiros de conexión; si lo que trae la conexión deja de continuar unos 8 segundos, se adopta otra copia una sola vez con discontinuidad, y solo si la conexión muere se abre otra. Barra de posición de la lista de canales (10 px) repuesta tras cada reconstrucción de la lista: queda visible siempre que la lista no quepa completa en pantalla — antes se veía solo a veces, porque las reconstrucciones la borraban y nadie la volvía a agregar. Series: la posición se guarda etiquetada con el capítulo realmente visto (antes, al cambiar de capítulo, quedaba pegada al capítulo nuevo), la tarjeta del Historial rotula la temporada real buscando el capítulo guardado en todas las temporadas de la serie, y al abrir una serie la preselección del capítulo guardado se resuelve antes de la primera carga — una sola carga, la correcta, sin pasar por la temporada por defecto — y la ventana de retoma ya no puede dejar el foco atrapado al reconstruirse la ficha.",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.76/WenuTV-TV-LG.ipk",
-  "releaseDate": "30/11/2026",
-  "sha256": "551d734f3401f303814ddf924749e21b32fab770ec1692fa91af31037a36dd22",
-  "size": 6291618,
-  "version": "2.3.76"
+  "changelog": "Versión de mantenimiento: misma app 2.3.76, empaquetado renovado\nSin cambios visibles: todo lo de la 2.3.76 sigue igual",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.77/WenuTV-TV-LG.ipk",
+  "releaseDate": "02/12/2026",
+  "sha256": "1774b566914d2f273fb243e45a206142a3b740a8aba65fb043a25f7d38da12ed",
+  "size": 6338304,
+  "version": "2.3.77"
 }
