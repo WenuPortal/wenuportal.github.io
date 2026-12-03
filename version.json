@@ -1,20 +1,20 @@
 {
-  "version": "2.4.13",
-  "releaseDate": "02/12/2026",
-  "changelog": "Canales en vivo más estables · El canal se recupera solo si se pega · La señal ya no retrocede ni se corta · Cambio de canal más rápido en el TV Box · Secciones del catálogo completas · Corrección de Anime e Infantil",
-  "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.13/WenuTV-Android.apk",
+  "version": "2.4.14",
+  "releaseDate": "03/12/2026",
+  "changelog": "Canales DirecTV y ESPN funcionando de nuevo · Las señales y las listas se actualizan sin reinstalar la app · Conexión al portal más rápida · Respaldo al abrir una película si un servidor falla · Programación en la guía de más canales · El catálogo se completa aunque la red falle al abrir · Al cambiar de categoría el canal sigue sonando, en la guía y en Deportes · Favoritos de Deportes iguales a los de la guía · En Deportes, Mundo muestra solo canales de deporte · Las listas M3U cargan completas aunque la red falle · Dos listas nuevas: España y Latinoamérica · Correcciones y mejoras menores",
+  "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.14/WenuTV-Android.apk",
   "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.77/WenuTV-TV-LG.ipk",
   "apk": {
-    "version": "2.4.13",
-    "code": 277,
-    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.13/WenuTV-Android.apk",
-    "notes": "Canales en vivo más estables · El canal se recupera solo si se pega · La señal ya no retrocede ni se corta · Cambio de canal más rápido en el TV Box · Secciones del catálogo completas · Corrección de Anime e Infantil"
+    "version": "2.4.14",
+    "code": 283,
+    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.14/WenuTV-Android.apk",
+    "notes": "Canales DirecTV y ESPN funcionando de nuevo · Las señales y las listas se actualizan sin reinstalar la app · Conexión al portal más rápida · Respaldo al abrir una película si un servidor falla · Programación en la guía de más canales · El catálogo se completa aunque la red falle al abrir · Al cambiar de categoría el canal sigue sonando, en la guía y en Deportes · Favoritos de Deportes iguales a los de la guía · En Deportes, Mundo muestra solo canales de deporte · Las listas M3U cargan completas aunque la red falle · Dos listas nuevas: España y Latinoamérica · Correcciones y mejoras menores"
   },
   "apk32": {
-    "version": "2.4.13",
-    "code": 278,
-    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.13/WenuTV-Android-TV.apk",
-    "notes": "Canales en vivo más estables · El canal se recupera solo si se pega · La señal ya no retrocede ni se corta · Cambio de canal más rápido en el TV Box · Secciones del catálogo completas · Corrección de Anime e Infantil"
+    "version": "2.4.14",
+    "code": 284,
+    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.14/WenuTV-Android-TV.apk",
+    "notes": "Canales DirecTV y ESPN funcionando de nuevo · Las señales y las listas se actualizan sin reinstalar la app · Conexión al portal más rápida · Respaldo al abrir una película si un servidor falla · Programación en la guía de más canales · El catálogo se completa aunque la red falle al abrir · Al cambiar de categoría el canal sigue sonando, en la guía y en Deportes · Favoritos de Deportes iguales a los de la guía · En Deportes, Mundo muestra solo canales de deporte · Las listas M3U cargan completas aunque la red falle · Dos listas nuevas: España y Latinoamérica · Correcciones y mejoras menores"
   },
   "tv": {
     "version": "2.3.77",
@@ -24,5 +24,5 @@
     "version": "1.2.2",
     "notes": "Arreglo de la descarga del Catálogo Completo en TVs con Kodi sobre webOS (como la LG C5): en la 1.2.1 el índice de 3 MB bajaba por el camino de flujo de la guía y la conexión caía a mitad de camino en las rutas de GitLab, así que la sección mostraba «No se pudo descargar el Catálogo Completo» (en el celular, con Kodi Android, sí funcionaba). Ahora el índice baja por la petición común del cliente HTTP, con reintentos, y suma dos espejos del mismo archivo antes que GitLab: la release «catalogo» de GitHub y la puerta de GitLab Pages, que lo sirve directo. Si todas las fuentes fallan, el aviso de error muestra la causa técnica. El vivo y la reproducción no cambian."
   },
-  "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.13/WenuTV-Android-TV.apk"
+  "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.14/WenuTV-Android-TV.apk"
 }
