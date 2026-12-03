@@ -1,8 +1,8 @@
 {
-  "changelog": "Versión de mantenimiento: misma app 2.3.76, empaquetado renovado\nSin cambios visibles: todo lo de la 2.3.76 sigue igual",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.77/WenuTV-TV-LG.ipk",
-  "releaseDate": "02/12/2026",
-  "sha256": "1774b566914d2f273fb243e45a206142a3b740a8aba65fb043a25f7d38da12ed",
-  "size": 6338304,
-  "version": "2.3.77"
+  "changelog": "Canales DirecTV y ESPN funcionando de nuevo\nLas señales y las listas se actualizan sin reinstalar la app\nConexión al portal más rápida\nRespaldo al abrir una película si un servidor falla\nProgramación en la guía de más canales\nEl catálogo se completa aunque la red falle al abrir\nFavoritos de Deportes iguales a los de la guía\nEn Deportes, Mundo muestra solo canales de deporte\nDos listas nuevas: España y Latinoamérica\nCorrecciones y mejoras menores",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.79/WenuTV-TV-LG.ipk",
+  "releaseDate": "03/12/2026",
+  "sha256": "51580081955488a5e7550dcfb43a520afc54a1b019e18a8f34842594dc3c560a",
+  "size": 6351024,
+  "version": "2.3.79"
 }
