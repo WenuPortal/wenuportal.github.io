@@ -1,20 +1,20 @@
 {
   "version": "2.4.15",
   "releaseDate": "07/12/2026",
-  "changelog": "Canales de deportes que volvieron: DSports y ESPN por TvPlus; Fox Deportes, ESPN Deportes y TNT Sports Chile por la18 · Audios por separado bajo cada Fuente · Ventana de reanudar al abrir una película o serie · Selector de Calidad en Ajuste de reproducir · Letra normal en los subtítulos · Barra de avance en la previa, igual que la de pantalla completa · Botón «Mini» en películas, en la previa y en pantalla completa, sin recargar al cambiar · Tarjeta de donaciones en Ayuda · Correcciones y mejoras menores",
+  "changelog": "• Canales de deportes que volvieron: DSports y ESPN por TvPlus; Fox Deportes, ESPN Deportes y TNT Sports Chile\n• Audios por separado bajo cada Fuente\n• Ventana de reanudar al abrir una película o serie\n• Selector de Calidad en Ajuste de reproducir\n• Letra normal en los subtítulos\n• Barra de avance en la previa, igual que la de pantalla completa\n• Botón «Mini» en películas, en la previa y en pantalla completa, sin recargar al cambiar\n• Tarjeta de donaciones en Ayuda\n• Correcciones y mejoras menores",
   "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.15/WenuTV-Android.apk",
   "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.79/WenuTV-TV-LG.ipk",
   "apk": {
     "version": "2.4.15",
     "code": 302,
     "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.15/WenuTV-Android.apk",
-    "notes": "Canales de deportes que volvieron: DSports y ESPN por TvPlus; Fox Deportes, ESPN Deportes y TNT Sports Chile por la18 · Audios por separado bajo cada Fuente · Ventana de reanudar al abrir una película o serie · Selector de Calidad en Ajuste de reproducir · Letra normal en los subtítulos · Barra de avance en la previa, igual que la de pantalla completa · Botón «Mini» en películas, en la previa y en pantalla completa, sin recargar al cambiar · Tarjeta de donaciones en Ayuda · Correcciones y mejoras menores"
+    "notes": "• Canales de deportes que volvieron: DSports y ESPN por TvPlus; Fox Deportes, ESPN Deportes y TNT Sports Chile\n• Audios por separado bajo cada Fuente\n• Ventana de reanudar al abrir una película o serie\n• Selector de Calidad en Ajuste de reproducir\n• Letra normal en los subtítulos\n• Barra de avance en la previa, igual que la de pantalla completa\n• Botón «Mini» en películas, en la previa y en pantalla completa, sin recargar al cambiar\n• Tarjeta de donaciones en Ayuda\n• Correcciones y mejoras menores"
   },
   "apk32": {
     "version": "2.4.15",
     "code": 303,
     "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.15/WenuTV-Android-TV.apk",
-    "notes": "Canales de deportes que volvieron: DSports y ESPN por TvPlus; Fox Deportes, ESPN Deportes y TNT Sports Chile por la18 · Audios por separado bajo cada Fuente · Ventana de reanudar al abrir una película o serie · Selector de Calidad en Ajuste de reproducir · Letra normal en los subtítulos · Barra de avance en la previa, igual que la de pantalla completa · Botón «Mini» en películas, en la previa y en pantalla completa, sin recargar al cambiar · Tarjeta de donaciones en Ayuda · Correcciones y mejoras menores"
+    "notes": "• Canales de deportes que volvieron: DSports y ESPN por TvPlus; Fox Deportes, ESPN Deportes y TNT Sports Chile\n• Audios por separado bajo cada Fuente\n• Ventana de reanudar al abrir una película o serie\n• Selector de Calidad en Ajuste de reproducir\n• Letra normal en los subtítulos\n• Barra de avance en la previa, igual que la de pantalla completa\n• Botón «Mini» en películas, en la previa y en pantalla completa, sin recargar al cambiar\n• Tarjeta de donaciones en Ayuda\n• Correcciones y mejoras menores"
   },
   "tv": {
     "version": "2.3.79",
