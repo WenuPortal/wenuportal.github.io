@@ -533,5 +533,18 @@
         "stream": "disney20"
       }
     ]
+  },
+  "recetas": {
+    "tvplus": {
+      "puentes": [
+        "live",
+        "live2",
+        "live3",
+        "live4"
+      ],
+      "patronViejo": "(https?:\\/\\/[^\\s\"'\\\\]+?\\/playlist\\/\\d+\\/index\\.m3u8\\?token=[A-Za-z0-9\\-_%.~+/=]+)",
+      "patronNuevo": "var\\s+src\\s*=\\s*\"(https?:\\/\\/[^\"]+?\\/playlist\\.php\\?id=\\d+&sig=[A-Za-z0-9]+)\"",
+      "cacheNuevaSeg": 300
+    }
   }
 }
