@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="plugin.video.wenutv" name="WenuTV" version="1.2.4" provider-name="WenuTV">
+<addon id="plugin.video.wenutv" name="WenuTV" version="1.2.5" provider-name="WenuTV">
  <requires><import addon="xbmc.python" version="3.0.1"/></requires>
  <extension point="xbmc.python.pluginsource" library="addon.py"><provides>video</provides></extension>
  <extension point="xbmc.service" library="service.py" start="login"/>
- <extension point="xbmc.addon.metadata"><path>plugin.video.wenutv-1.2.4.zip</path><summary lang="es_ES">WenuTV — La tele para todos. Películas, series y televisión en vivo con el reproductor de Kodi.</summary><summary lang="en_GB">WenuTV — TV for everyone. Movies, series and live television with Kodi's player.</summary><description lang="es_ES">WenuTV — La tele para todos. Películas, series y televisión en vivo con el reproductor de Kodi.</description><description lang="en_GB">WenuTV — TV for everyone. Movies, series and live television with Kodi's player.</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets></extension>
+ <extension point="xbmc.addon.metadata"><path>plugin.video.wenutv-1.2.5.zip</path><summary lang="es_ES">WenuTV — La tele para todos. Películas, series y televisión en vivo con el reproductor de Kodi.</summary><summary lang="en_GB">WenuTV — TV for everyone. Movies, series and live television with Kodi's player.</summary><description lang="es_ES">WenuTV — La tele para todos. Películas, series y televisión en vivo con el reproductor de Kodi.</description><description lang="en_GB">WenuTV — TV for everyone. Movies, series and live television with Kodi's player.</description><platform>all</platform><license>MIT</license><assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets></extension>
 </addon>
 <addon id="repository.wenutv" name="Repositorio WenuTV" version="1.0.2" provider-name="WenuTV">
  <requires><import addon="xbmc.addon" version="17.0.0"/></requires>
