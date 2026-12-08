@@ -21,8 +21,8 @@
     "notes": "Canales DirecTV y ESPN funcionando de nuevo · Las señales y las listas se actualizan sin reinstalar la app · Conexión al portal más rápida · Respaldo al abrir una película si un servidor falla · Programación en la guía de más canales · El catálogo se completa aunque la red falle al abrir · Favoritos de Deportes iguales a los de la guía · En Deportes, Mundo muestra solo canales de deporte · Dos listas nuevas: España y Latinoamérica · Correcciones y mejoras menores"
   },
   "kodi": {
-    "version": "1.2.5",
-    "notes": "• Nuevos canales de deportes: se piden con la red propia de Kodi\n• Portadas en Destacados y Películas\n• El orden de las secciones se respeta: las novedades primero\n• Correcciones y mejoras menores"
+    "version": "1.2.6",
+    "notes": "• Portadas de las primeras películas en Destacados y Películas\n• Nuevos canales de deportes: otra puerta de la señal y error con el motivo real\n• Correcciones y mejoras menores"
   },
   "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.15/WenuTV-Android-TV.apk"
 }
