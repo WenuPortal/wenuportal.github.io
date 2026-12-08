@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "actualizado": "2026-12-08",
  "grupoDirectvEspn": {
   "id": "directv_espn",
@@ -319,217 +319,217 @@
   "canales": [
    {
     "nombre": "ESPN",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "espn"
    },
    {
     "nombre": "ESPN 2",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "espn2"
    },
    {
     "nombre": "ESPN 2 México",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "espn2mx"
    },
    {
     "nombre": "ESPN Deportes",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "espndeportes"
    },
    {
     "nombre": "ESPN 1 NL",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "espn1_nl"
    },
    {
     "nombre": "Fox Sports",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "foxsports"
    },
    {
     "nombre": "Fox Deportes",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "foxdeportes"
    },
    {
     "nombre": "Fox One 1",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "foxone1"
    },
    {
     "nombre": "TUDN",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "tudn"
    },
    {
     "nombre": "TUDN México",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "tudn_mx"
    },
    {
     "nombre": "Azteca 7",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "azteca7"
    },
    {
     "nombre": "Azteca Deportes",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "azteca_deportes"
    },
    {
     "nombre": "Canal 5",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "canal5"
    },
    {
     "nombre": "Telemundo",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "telemundo"
    },
    {
     "nombre": "Univision",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "univision"
    },
    {
     "nombre": "Win Sports",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "winsports"
    },
    {
     "nombre": "Win Sports Plus",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "winsportsplus"
    },
    {
     "nombre": "TNT Sports Chile",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "tntsportschile"
    },
    {
     "nombre": "beIN Sports",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "beinsportes"
    },
    {
     "nombre": "MAX 5",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "max5"
    },
    {
     "nombre": "Hypermotion 1",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "hypermotion1"
    },
    {
     "nombre": "NBA 01",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "nba01"
    },
    {
     "nombre": "NBA 02",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "nba02"
    },
    {
     "nombre": "Disney 1",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney1"
    },
    {
     "nombre": "Disney 2",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney2"
    },
    {
     "nombre": "Disney 3",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney3"
    },
    {
     "nombre": "Disney 4",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney4"
    },
    {
     "nombre": "Disney 5",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney5"
    },
    {
     "nombre": "Disney 6",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney6"
    },
    {
     "nombre": "Disney 7",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney7"
    },
    {
     "nombre": "Disney 8",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney8"
    },
    {
     "nombre": "Disney 9",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney9"
    },
    {
     "nombre": "Disney 10",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney10"
    },
    {
     "nombre": "Disney 11",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney11"
    },
    {
     "nombre": "Disney 12",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney12"
    },
    {
     "nombre": "Disney 13",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney13"
    },
    {
     "nombre": "Disney 14",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney14"
    },
    {
     "nombre": "Disney 15",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney15"
    },
    {
     "nombre": "Disney 16",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney16"
    },
    {
     "nombre": "Disney 17",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney17"
    },
    {
     "nombre": "Disney 18",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney18"
    },
    {
     "nombre": "Disney 19",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney19"
    },
    {
     "nombre": "Disney 20",
-    "tipo": "streamtp",
+    "tipo": "la18",
     "stream": "disney20"
    }
   ]
