@@ -1,550 +1,550 @@
 {
-  "version": 1,
-  "actualizado": "2026-12-02",
-  "grupoDirectvEspn": {
-    "id": "directv_espn",
-    "nombre": "DirecTV Sports y ESPN",
-    "desc": "DSports (1, 2, +), ON DIRECTV, ESPN (1 a 7, Premium, México 1 a 5), TyC Sports, TUDN, Fox Sports y señales de Estados Unidos y Brasil",
-    "canales": [
-      {
-        "nombre": "DSports / DirecTV Sports",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",
-        "tipo": "tvplus",
-        "codigo": "directvsports",
-        "pagina": "directv-sports-en-vivo.php"
-      },
-      {
-        "nombre": "DSports 2",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png",
-        "tipo": "tvplus",
-        "codigo": "directvsports2",
-        "pagina": "directv-sports-2-en-vivo.php"
-      },
-      {
-        "nombre": "DSports +",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",
-        "tipo": "tvplus",
-        "codigo": "directvsportsplus",
-        "pagina": "directv-sports-plus-en-vivo.php"
-      },
-      {
-        "nombre": "ON DIRECTV HD",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",
-        "tipo": "portal",
-        "channelCode": "cyx_61366620180839483689757919"
-      },
-      {
-        "nombre": "ESPN",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn",
-        "pagina": "espn-en-vivo.php",
-        "epg": {
-          "fuente": "CL1",
-          "id": "Canal.ESPN.(Chile).cl"
-        }
-      },
-      {
-        "nombre": "ESPN 2",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn2",
-        "pagina": "espn-2-en-vivo.php",
-        "epg": {
-          "fuente": "CL1",
-          "id": "Canal.ESPN.2.(Chile).cl"
-        }
-      },
-      {
-        "nombre": "ESPN 3",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn3",
-        "pagina": "espn-3-en-vivo.php",
-        "epg": {
-          "fuente": "CL1",
-          "id": "Canal.ESPN.3.(Chile).cl"
-        }
-      },
-      {
-        "nombre": "ESPN 4",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn4",
-        "pagina": "espn-4-en-vivo.php",
-        "epg": {
-          "fuente": "CO1",
-          "id": "ESPN.4.co"
-        }
-      },
-      {
-        "nombre": "ESPN 5",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn5",
-        "pagina": "espn-5-en-vivo.php",
-        "epg": {
-          "fuente": "CO1",
-          "id": "ESPN.5.co"
-        }
-      },
-      {
-        "nombre": "ESPN 6",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn6",
-        "pagina": "espn-6-en-vivo.php",
-        "epg": {
-          "fuente": "CO1",
-          "id": "ESPN.6.HD.co"
-        }
-      },
-      {
-        "nombre": "ESPN 7",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn7",
-        "pagina": "espn-7-en-vivo.php",
-        "epg": {
-          "fuente": "CO1",
-          "id": "ESPN.7.HD.co"
-        }
-      },
-      {
-        "nombre": "ESPN Premium",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espnpremiumlat",
-        "pagina": "espn-premium-en-vivo.php"
-      },
-      {
-        "nombre": "ESPN México",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espnmexico",
-        "pagina": "espn-mexico-en-vivo.php",
-        "epg": {
-          "fuente": "MX1",
-          "id": "ESPN.MX.mx"
-        }
-      },
-      {
-        "nombre": "ESPN 2 México",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn2mexico",
-        "pagina": "espn-2-mexico-en-vivo.php",
-        "epg": {
-          "fuente": "MX1",
-          "id": "ESPN.2.mx"
-        }
-      },
-      {
-        "nombre": "ESPN 3 México",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn3mexico",
-        "pagina": "espn-3-mexico-en-vivo.php",
-        "epg": {
-          "fuente": "MX1",
-          "id": "ESPN.3.mx"
-        }
-      },
-      {
-        "nombre": "ESPN 4 México",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn4mexico",
-        "pagina": "espn-4-mexico-en-vivo.php"
-      },
-      {
-        "nombre": "ESPN 5 México",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "tipo": "tvplus",
-        "codigo": "espn5mexico",
-        "pagina": "espn-5-mexico-en-vivo.php",
-        "epg": {
-          "fuente": "MX1",
-          "id": "ESPN.5.mx"
-        }
-      },
-      {
-        "nombre": "TyC Sports",
-        "logo": "",
-        "tipo": "tvplus",
-        "codigo": "tycsports",
-        "pagina": "tyc-sports-en-vivo.php",
-        "epg": {
-          "fuente": "AR1",
-          "id": "Canal.TyC.Sports.ar"
-        }
-      },
-      {
-        "nombre": "TUDN",
-        "logo": "",
-        "tipo": "tvplus",
-        "codigo": "tudn",
-        "pagina": "tudn-en-vivo.php",
-        "epg": {
-          "fuente": "MX1",
-          "id": "Canal.TUDN.(México).mx"
-        }
-      },
-      {
-        "nombre": "Fox Sports",
-        "logo": "",
-        "tipo": "tvplus",
-        "codigo": "foxsports",
-        "pagina": "fox-sports-en-vivo.php",
-        "epg": {
-          "fuente": "MX1",
-          "id": "Canal.Fox.Sports.(México).mx"
-        }
-      },
-      {
-        "nombre": "ESPN (Estados Unidos) HD",
-        "logo": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
-        "tipo": "directa",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
-        "epg": {
-          "fuente": "US2",
-          "id": "ESPN.HD.us2"
-        }
-      },
-      {
-        "nombre": "ESPN 2 (Estados Unidos) HD",
-        "logo": "https://i.imgur.com/00tsvjE.png",
-        "tipo": "directa",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
-        "epg": {
-          "fuente": "US2",
-          "id": "ESPN2.HD.us2"
-        }
-      },
-      {
-        "nombre": "ESPNU (Estados Unidos) HD",
-        "logo": "https://i.imgur.com/HiBrysh.png",
-        "tipo": "directa",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
-        "epg": {
-          "fuente": "US2",
-          "id": "ESPNU.HD.us2"
-        }
-      },
-      {
-        "nombre": "ESPN Brasil",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "tipo": "directa",
-        "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
-        "epg": {
-          "fuente": "BR2",
-          "id": "ESPN.br"
-        }
-      },
-      {
-        "nombre": "ESPN 3 Brasil",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "tipo": "directa",
-        "url": "http://181.78.197.59:8000/play/a081/index.m3u8",
-        "epg": {
-          "fuente": "BR2",
-          "id": "ESPN.3.br"
-        }
-      },
-      {
-        "nombre": "ESPN 4 Brasil",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-        "tipo": "directa",
-        "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
-        "epg": {
-          "fuente": "BR2",
-          "id": "ESPN.4.br"
-        }
-      },
-      {
-        "nombre": "ESPN 8: The Ocho",
-        "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
-        "tipo": "directa",
-        "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8",
-        "epg": {
-          "fuente": "US2",
-          "id": "ESPN8.The.Ocho.us2"
-        }
-      }
-    ]
-  },
-  "listas": [
-    {
-      "id": "cl_tv",
-      "nombre": "Chile - Señal Abierta y Nacionales",
-      "url": "https://iptv-org.github.io/iptv/countries/cl.m3u",
-      "desc": "211 canales de Chile: TVN, Canal 13, Mega, La Red, TV Chile, 13C, regionales"
-    },
-    {
-      "id": "es_tdt",
-      "nombre": "España - Canales Nacionales y TDT",
-      "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
-      "desc": "320+ canales: La 1, La 2, Antena 3, Telecinco, laSexta, autonómicas"
-    },
-    {
-      "id": "latam_spa",
-      "nombre": "Latinoamérica y Deportes (Hispano)",
-      "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
-      "desc": "Canales en español de Colombia, México, Argentina, Chile y Perú"
-    },
-    {
-      "id": "sports_iptv",
-      "nombre": "Deportes Internacionales",
-      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
-      "desc": "Transmisiones deportivas y canales de competiciones"
-    },
-    {
-      "id": "movies_iptv",
-      "nombre": "Cine y Series 24/7",
-      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
-      "desc": "Cine clásico, cine de acción y canales continuos de series"
+ "version": 2,
+ "actualizado": "2026-12-08",
+ "grupoDirectvEspn": {
+  "id": "directv_espn",
+  "nombre": "DirecTV Sports y ESPN",
+  "desc": "DSports (1, 2, +), ON DIRECTV, ESPN (1 a 7, Premium, México 1 a 5), TyC Sports, TUDN, Fox Sports y señales de Estados Unidos y Brasil",
+  "canales": [
+   {
+    "nombre": "DSports / DirecTV Sports",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",
+    "tipo": "tvplus",
+    "codigo": "directvsports",
+    "pagina": "directv-sports-en-vivo.php"
+   },
+   {
+    "nombre": "DSports 2",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png",
+    "tipo": "tvplus",
+    "codigo": "directvsports2",
+    "pagina": "directv-sports-2-en-vivo.php"
+   },
+   {
+    "nombre": "DSports +",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",
+    "tipo": "tvplus",
+    "codigo": "directvsportsplus",
+    "pagina": "directv-sports-plus-en-vivo.php"
+   },
+   {
+    "nombre": "ON DIRECTV HD",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",
+    "tipo": "portal",
+    "channelCode": "cyx_61366620180839483689757919"
+   },
+   {
+    "nombre": "ESPN",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn",
+    "pagina": "espn-en-vivo.php",
+    "epg": {
+     "fuente": "CL1",
+     "id": "Canal.ESPN.(Chile).cl"
     }
-  ],
-  "rescates": {
-    "dsports": "directvsports",
-    "directv sports": "directvsports",
-    "dsports 2": "directvsports2",
-    "directv sports 2": "directvsports2",
-    "dsports +": "directvsportsplus",
-    "directv sports +": "directvsportsplus",
-    "dsports plus": "directvsportsplus"
-  },
-  "la18": {
-    "nota": "Sección nueva 2026-12-05: señales la18hd (receta la18:<stream>, resuelve el servicio al sintonizar). Los cargadores anteriores a Assets 288 ignoran esta clave completa; solo la leen las builds nuevas y las mezclan en el grupo DirecTV/ESPN de Deportes, sin duplicar nombres ya presentes. Fuente de los stream: la agenda viva de la18hd.su (agenda123.json, 2026-12-05), la misma que usa la app Deportes TV 2.0.3.",
-    "canales": [
-      {
-        "nombre": "ESPN",
-        "tipo": "la18",
-        "stream": "espn"
-      },
-      {
-        "nombre": "ESPN 2",
-        "tipo": "la18",
-        "stream": "espn2"
-      },
-      {
-        "nombre": "ESPN 2 México",
-        "tipo": "la18",
-        "stream": "espn2mx"
-      },
-      {
-        "nombre": "ESPN Deportes",
-        "tipo": "la18",
-        "stream": "espndeportes"
-      },
-      {
-        "nombre": "ESPN 1 NL",
-        "tipo": "la18",
-        "stream": "espn1_nl"
-      },
-      {
-        "nombre": "Fox Sports",
-        "tipo": "la18",
-        "stream": "foxsports"
-      },
-      {
-        "nombre": "Fox Deportes",
-        "tipo": "la18",
-        "stream": "foxdeportes"
-      },
-      {
-        "nombre": "Fox One 1",
-        "tipo": "la18",
-        "stream": "foxone1"
-      },
-      {
-        "nombre": "TUDN",
-        "tipo": "la18",
-        "stream": "tudn"
-      },
-      {
-        "nombre": "TUDN México",
-        "tipo": "la18",
-        "stream": "tudn_mx"
-      },
-      {
-        "nombre": "Azteca 7",
-        "tipo": "la18",
-        "stream": "azteca7"
-      },
-      {
-        "nombre": "Azteca Deportes",
-        "tipo": "la18",
-        "stream": "azteca_deportes"
-      },
-      {
-        "nombre": "Canal 5",
-        "tipo": "la18",
-        "stream": "canal5"
-      },
-      {
-        "nombre": "Telemundo",
-        "tipo": "la18",
-        "stream": "telemundo"
-      },
-      {
-        "nombre": "Univision",
-        "tipo": "la18",
-        "stream": "univision"
-      },
-      {
-        "nombre": "Win Sports",
-        "tipo": "la18",
-        "stream": "winsports"
-      },
-      {
-        "nombre": "Win Sports Plus",
-        "tipo": "la18",
-        "stream": "winsportsplus"
-      },
-      {
-        "nombre": "TNT Sports Chile",
-        "tipo": "la18",
-        "stream": "tntsportschile"
-      },
-      {
-        "nombre": "beIN Sports",
-        "tipo": "la18",
-        "stream": "beinsportes"
-      },
-      {
-        "nombre": "MAX 5",
-        "tipo": "la18",
-        "stream": "max5"
-      },
-      {
-        "nombre": "Hypermotion 1",
-        "tipo": "la18",
-        "stream": "hypermotion1"
-      },
-      {
-        "nombre": "NBA 01",
-        "tipo": "la18",
-        "stream": "nba01"
-      },
-      {
-        "nombre": "NBA 02",
-        "tipo": "la18",
-        "stream": "nba02"
-      },
-      {
-        "nombre": "Disney 1",
-        "tipo": "la18",
-        "stream": "disney1"
-      },
-      {
-        "nombre": "Disney 2",
-        "tipo": "la18",
-        "stream": "disney2"
-      },
-      {
-        "nombre": "Disney 3",
-        "tipo": "la18",
-        "stream": "disney3"
-      },
-      {
-        "nombre": "Disney 4",
-        "tipo": "la18",
-        "stream": "disney4"
-      },
-      {
-        "nombre": "Disney 5",
-        "tipo": "la18",
-        "stream": "disney5"
-      },
-      {
-        "nombre": "Disney 6",
-        "tipo": "la18",
-        "stream": "disney6"
-      },
-      {
-        "nombre": "Disney 7",
-        "tipo": "la18",
-        "stream": "disney7"
-      },
-      {
-        "nombre": "Disney 8",
-        "tipo": "la18",
-        "stream": "disney8"
-      },
-      {
-        "nombre": "Disney 9",
-        "tipo": "la18",
-        "stream": "disney9"
-      },
-      {
-        "nombre": "Disney 10",
-        "tipo": "la18",
-        "stream": "disney10"
-      },
-      {
-        "nombre": "Disney 11",
-        "tipo": "la18",
-        "stream": "disney11"
-      },
-      {
-        "nombre": "Disney 12",
-        "tipo": "la18",
-        "stream": "disney12"
-      },
-      {
-        "nombre": "Disney 13",
-        "tipo": "la18",
-        "stream": "disney13"
-      },
-      {
-        "nombre": "Disney 14",
-        "tipo": "la18",
-        "stream": "disney14"
-      },
-      {
-        "nombre": "Disney 15",
-        "tipo": "la18",
-        "stream": "disney15"
-      },
-      {
-        "nombre": "Disney 16",
-        "tipo": "la18",
-        "stream": "disney16"
-      },
-      {
-        "nombre": "Disney 17",
-        "tipo": "la18",
-        "stream": "disney17"
-      },
-      {
-        "nombre": "Disney 18",
-        "tipo": "la18",
-        "stream": "disney18"
-      },
-      {
-        "nombre": "Disney 19",
-        "tipo": "la18",
-        "stream": "disney19"
-      },
-      {
-        "nombre": "Disney 20",
-        "tipo": "la18",
-        "stream": "disney20"
-      }
-    ]
-  },
-  "recetas": {
-    "tvplus": {
-      "puentes": [
-        "live",
-        "live2",
-        "live3",
-        "live4"
-      ],
-      "patronViejo": "(https?:\\/\\/[^\\s\"'\\\\]+?\\/playlist\\/\\d+\\/index\\.m3u8\\?token=[A-Za-z0-9\\-_%.~+/=]+)",
-      "patronNuevo": "var\\s+src\\s*=\\s*\"(https?:\\/\\/[^\"]+?\\/playlist\\.php\\?id=\\d+&sig=[A-Za-z0-9]+)\"",
-      "cacheNuevaSeg": 300
+   },
+   {
+    "nombre": "ESPN 2",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn2",
+    "pagina": "espn-2-en-vivo.php",
+    "epg": {
+     "fuente": "CL1",
+     "id": "Canal.ESPN.2.(Chile).cl"
     }
+   },
+   {
+    "nombre": "ESPN 3",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn3",
+    "pagina": "espn-3-en-vivo.php",
+    "epg": {
+     "fuente": "CL1",
+     "id": "Canal.ESPN.3.(Chile).cl"
+    }
+   },
+   {
+    "nombre": "ESPN 4",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn4",
+    "pagina": "espn-4-en-vivo.php",
+    "epg": {
+     "fuente": "CO1",
+     "id": "ESPN.4.co"
+    }
+   },
+   {
+    "nombre": "ESPN 5",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn5",
+    "pagina": "espn-5-en-vivo.php",
+    "epg": {
+     "fuente": "CO1",
+     "id": "ESPN.5.co"
+    }
+   },
+   {
+    "nombre": "ESPN 6",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn6",
+    "pagina": "espn-6-en-vivo.php",
+    "epg": {
+     "fuente": "CO1",
+     "id": "ESPN.6.HD.co"
+    }
+   },
+   {
+    "nombre": "ESPN 7",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn7",
+    "pagina": "espn-7-en-vivo.php",
+    "epg": {
+     "fuente": "CO1",
+     "id": "ESPN.7.HD.co"
+    }
+   },
+   {
+    "nombre": "ESPN Premium",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espnpremiumlat",
+    "pagina": "espn-premium-en-vivo.php"
+   },
+   {
+    "nombre": "ESPN México",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espnmexico",
+    "pagina": "espn-mexico-en-vivo.php",
+    "epg": {
+     "fuente": "MX1",
+     "id": "ESPN.MX.mx"
+    }
+   },
+   {
+    "nombre": "ESPN 2 México",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn2mexico",
+    "pagina": "espn-2-mexico-en-vivo.php",
+    "epg": {
+     "fuente": "MX1",
+     "id": "ESPN.2.mx"
+    }
+   },
+   {
+    "nombre": "ESPN 3 México",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn3mexico",
+    "pagina": "espn-3-mexico-en-vivo.php",
+    "epg": {
+     "fuente": "MX1",
+     "id": "ESPN.3.mx"
+    }
+   },
+   {
+    "nombre": "ESPN 4 México",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn4mexico",
+    "pagina": "espn-4-mexico-en-vivo.php"
+   },
+   {
+    "nombre": "ESPN 5 México",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "tipo": "tvplus",
+    "codigo": "espn5mexico",
+    "pagina": "espn-5-mexico-en-vivo.php",
+    "epg": {
+     "fuente": "MX1",
+     "id": "ESPN.5.mx"
+    }
+   },
+   {
+    "nombre": "TyC Sports",
+    "logo": "",
+    "tipo": "tvplus",
+    "codigo": "tycsports",
+    "pagina": "tyc-sports-en-vivo.php",
+    "epg": {
+     "fuente": "AR1",
+     "id": "Canal.TyC.Sports.ar"
+    }
+   },
+   {
+    "nombre": "TUDN",
+    "logo": "",
+    "tipo": "tvplus",
+    "codigo": "tudn",
+    "pagina": "tudn-en-vivo.php",
+    "epg": {
+     "fuente": "MX1",
+     "id": "Canal.TUDN.(México).mx"
+    }
+   },
+   {
+    "nombre": "Fox Sports",
+    "logo": "",
+    "tipo": "tvplus",
+    "codigo": "foxsports",
+    "pagina": "fox-sports-en-vivo.php",
+    "epg": {
+     "fuente": "MX1",
+     "id": "Canal.Fox.Sports.(México).mx"
+    }
+   },
+   {
+    "nombre": "ESPN (Estados Unidos) HD",
+    "logo": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
+    "tipo": "directa",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+    "epg": {
+     "fuente": "US2",
+     "id": "ESPN.HD.us2"
+    }
+   },
+   {
+    "nombre": "ESPN 2 (Estados Unidos) HD",
+    "logo": "https://i.imgur.com/00tsvjE.png",
+    "tipo": "directa",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
+    "epg": {
+     "fuente": "US2",
+     "id": "ESPN2.HD.us2"
+    }
+   },
+   {
+    "nombre": "ESPNU (Estados Unidos) HD",
+    "logo": "https://i.imgur.com/HiBrysh.png",
+    "tipo": "directa",
+    "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
+    "epg": {
+     "fuente": "US2",
+     "id": "ESPNU.HD.us2"
+    }
+   },
+   {
+    "nombre": "ESPN Brasil",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "tipo": "directa",
+    "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
+    "epg": {
+     "fuente": "BR2",
+     "id": "ESPN.br"
+    }
+   },
+   {
+    "nombre": "ESPN 3 Brasil",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "tipo": "directa",
+    "url": "http://181.78.197.59:8000/play/a081/index.m3u8",
+    "epg": {
+     "fuente": "BR2",
+     "id": "ESPN.3.br"
+    }
+   },
+   {
+    "nombre": "ESPN 4 Brasil",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+    "tipo": "directa",
+    "url": "http://181.78.197.59:8000/play/a07n/index.m3u8",
+    "epg": {
+     "fuente": "BR2",
+     "id": "ESPN.4.br"
+    }
+   },
+   {
+    "nombre": "ESPN 8: The Ocho",
+    "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
+    "tipo": "directa",
+    "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8",
+    "epg": {
+     "fuente": "US2",
+     "id": "ESPN8.The.Ocho.us2"
+    }
+   }
+  ]
+ },
+ "listas": [
+  {
+   "id": "cl_tv",
+   "nombre": "Chile - Señal Abierta y Nacionales",
+   "url": "https://iptv-org.github.io/iptv/countries/cl.m3u",
+   "desc": "211 canales de Chile: TVN, Canal 13, Mega, La Red, TV Chile, 13C, regionales"
+  },
+  {
+   "id": "es_tdt",
+   "nombre": "España - Canales Nacionales y TDT",
+   "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
+   "desc": "320+ canales: La 1, La 2, Antena 3, Telecinco, laSexta, autonómicas"
+  },
+  {
+   "id": "latam_spa",
+   "nombre": "Latinoamérica y Deportes (Hispano)",
+   "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+   "desc": "Canales en español de Colombia, México, Argentina, Chile y Perú"
+  },
+  {
+   "id": "sports_iptv",
+   "nombre": "Deportes Internacionales",
+   "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+   "desc": "Transmisiones deportivas y canales de competiciones"
+  },
+  {
+   "id": "movies_iptv",
+   "nombre": "Cine y Series 24/7",
+   "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+   "desc": "Cine clásico, cine de acción y canales continuos de series"
   }
+ ],
+ "rescates": {
+  "dsports": "directvsports",
+  "directv sports": "directvsports",
+  "dsports 2": "directvsports2",
+  "directv sports 2": "directvsports2",
+  "dsports +": "directvsportsplus",
+  "directv sports +": "directvsportsplus",
+  "dsports plus": "directvsportsplus"
+ },
+ "la18": {
+  "nota": "Sección nueva 2026-12-05: señales la18hd (receta la18:<stream>, resuelve el servicio al sintonizar). Los cargadores anteriores a Assets 288 ignoran esta clave completa; solo la leen las builds nuevas y las mezclan en el grupo DirecTV/ESPN de Deportes, sin duplicar nombres ya presentes. Fuente de los stream: la agenda viva de la18hd.su (agenda123.json, 2026-12-05), la misma que usa la app Deportes TV 2.0.3.",
+  "canales": [
+   {
+    "nombre": "ESPN",
+    "tipo": "streamtp",
+    "stream": "espn"
+   },
+   {
+    "nombre": "ESPN 2",
+    "tipo": "streamtp",
+    "stream": "espn2"
+   },
+   {
+    "nombre": "ESPN 2 México",
+    "tipo": "streamtp",
+    "stream": "espn2mx"
+   },
+   {
+    "nombre": "ESPN Deportes",
+    "tipo": "streamtp",
+    "stream": "espndeportes"
+   },
+   {
+    "nombre": "ESPN 1 NL",
+    "tipo": "streamtp",
+    "stream": "espn1_nl"
+   },
+   {
+    "nombre": "Fox Sports",
+    "tipo": "streamtp",
+    "stream": "foxsports"
+   },
+   {
+    "nombre": "Fox Deportes",
+    "tipo": "streamtp",
+    "stream": "foxdeportes"
+   },
+   {
+    "nombre": "Fox One 1",
+    "tipo": "streamtp",
+    "stream": "foxone1"
+   },
+   {
+    "nombre": "TUDN",
+    "tipo": "streamtp",
+    "stream": "tudn"
+   },
+   {
+    "nombre": "TUDN México",
+    "tipo": "streamtp",
+    "stream": "tudn_mx"
+   },
+   {
+    "nombre": "Azteca 7",
+    "tipo": "streamtp",
+    "stream": "azteca7"
+   },
+   {
+    "nombre": "Azteca Deportes",
+    "tipo": "streamtp",
+    "stream": "azteca_deportes"
+   },
+   {
+    "nombre": "Canal 5",
+    "tipo": "streamtp",
+    "stream": "canal5"
+   },
+   {
+    "nombre": "Telemundo",
+    "tipo": "streamtp",
+    "stream": "telemundo"
+   },
+   {
+    "nombre": "Univision",
+    "tipo": "streamtp",
+    "stream": "univision"
+   },
+   {
+    "nombre": "Win Sports",
+    "tipo": "streamtp",
+    "stream": "winsports"
+   },
+   {
+    "nombre": "Win Sports Plus",
+    "tipo": "streamtp",
+    "stream": "winsportsplus"
+   },
+   {
+    "nombre": "TNT Sports Chile",
+    "tipo": "streamtp",
+    "stream": "tntsportschile"
+   },
+   {
+    "nombre": "beIN Sports",
+    "tipo": "streamtp",
+    "stream": "beinsportes"
+   },
+   {
+    "nombre": "MAX 5",
+    "tipo": "streamtp",
+    "stream": "max5"
+   },
+   {
+    "nombre": "Hypermotion 1",
+    "tipo": "streamtp",
+    "stream": "hypermotion1"
+   },
+   {
+    "nombre": "NBA 01",
+    "tipo": "streamtp",
+    "stream": "nba01"
+   },
+   {
+    "nombre": "NBA 02",
+    "tipo": "streamtp",
+    "stream": "nba02"
+   },
+   {
+    "nombre": "Disney 1",
+    "tipo": "streamtp",
+    "stream": "disney1"
+   },
+   {
+    "nombre": "Disney 2",
+    "tipo": "streamtp",
+    "stream": "disney2"
+   },
+   {
+    "nombre": "Disney 3",
+    "tipo": "streamtp",
+    "stream": "disney3"
+   },
+   {
+    "nombre": "Disney 4",
+    "tipo": "streamtp",
+    "stream": "disney4"
+   },
+   {
+    "nombre": "Disney 5",
+    "tipo": "streamtp",
+    "stream": "disney5"
+   },
+   {
+    "nombre": "Disney 6",
+    "tipo": "streamtp",
+    "stream": "disney6"
+   },
+   {
+    "nombre": "Disney 7",
+    "tipo": "streamtp",
+    "stream": "disney7"
+   },
+   {
+    "nombre": "Disney 8",
+    "tipo": "streamtp",
+    "stream": "disney8"
+   },
+   {
+    "nombre": "Disney 9",
+    "tipo": "streamtp",
+    "stream": "disney9"
+   },
+   {
+    "nombre": "Disney 10",
+    "tipo": "streamtp",
+    "stream": "disney10"
+   },
+   {
+    "nombre": "Disney 11",
+    "tipo": "streamtp",
+    "stream": "disney11"
+   },
+   {
+    "nombre": "Disney 12",
+    "tipo": "streamtp",
+    "stream": "disney12"
+   },
+   {
+    "nombre": "Disney 13",
+    "tipo": "streamtp",
+    "stream": "disney13"
+   },
+   {
+    "nombre": "Disney 14",
+    "tipo": "streamtp",
+    "stream": "disney14"
+   },
+   {
+    "nombre": "Disney 15",
+    "tipo": "streamtp",
+    "stream": "disney15"
+   },
+   {
+    "nombre": "Disney 16",
+    "tipo": "streamtp",
+    "stream": "disney16"
+   },
+   {
+    "nombre": "Disney 17",
+    "tipo": "streamtp",
+    "stream": "disney17"
+   },
+   {
+    "nombre": "Disney 18",
+    "tipo": "streamtp",
+    "stream": "disney18"
+   },
+   {
+    "nombre": "Disney 19",
+    "tipo": "streamtp",
+    "stream": "disney19"
+   },
+   {
+    "nombre": "Disney 20",
+    "tipo": "streamtp",
+    "stream": "disney20"
+   }
+  ]
+ },
+ "recetas": {
+  "tvplus": {
+   "puentes": [
+    "live",
+    "live2",
+    "live3",
+    "live4"
+   ],
+   "patronViejo": "(https?:\\/\\/[^\\s\"'\\\\]+?\\/playlist\\/\\d+\\/index\\.m3u8\\?token=[A-Za-z0-9\\-_%.~+/=]+)",
+   "patronNuevo": "var\\s+src\\s*=\\s*\"(https?:\\/\\/[^\"]+?\\/playlist\\.php\\?id=\\d+&sig=[A-Za-z0-9]+)\"",
+   "cacheNuevaSeg": 300
+  }
+ }
 }
