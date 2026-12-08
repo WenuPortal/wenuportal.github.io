@@ -1,8 +1,8 @@
 {
-  "changelog": "• Nuevos canales de deportes\n• Deportes carga en unos 5 segundos\n• Recomendadas hoy bajo el banner\n• Buscador en Deportes\n• Audios por separado bajo cada Fuente\n• Correcciones y mejoras menores",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.83/WenuTV-TV-LG.ipk",
+  "changelog": "• Previa con pausa, barra de avance y adelantar manteniendo apretado\n• Calidad visible junto a la barra, sin tapar los subtítulos\n• Recuperación más rápida cuando se pierde la señal en vivo\n• Correcciones y mejoras menores",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.87/WenuTV-TV-LG.ipk",
   "releaseDate": "08/12/2026",
-  "sha256": "463a8b8e6a68474037d9659c743d81f0a0ad4d93ad0dc30276382e66ee17b931",
-  "size": 6342172,
-  "version": "2.3.83"
+  "sha256": "8d4a199e5077ebb365fb318b64f05250703aad1b0b9a75eac2edb1030975c48a",
+  "size": 6363378,
+  "version": "2.3.87"
 }

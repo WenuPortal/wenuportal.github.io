@@ -3,7 +3,7 @@
   "releaseDate": "08/12/2026",
   "changelog": "• Nuevos canales de deportes cargan en unos 5 segundos\n• Adelantar una película ya no la reinicia\n• Rutas de deportes verificadas antes de reproducir\n• Correcciones y mejoras menores",
   "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.16/WenuTV-Android.apk",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.83/WenuTV-TV-LG.ipk",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.87/WenuTV-TV-LG.ipk",
   "apk": {
     "version": "2.4.16",
     "code": 310,
@@ -17,8 +17,8 @@
     "notes": "• Nuevos canales de deportes cargan en unos 5 segundos\n• Adelantar una película ya no la reinicia\n• Rutas de deportes verificadas antes de reproducir\n• Correcciones y mejoras menores"
   },
   "tv": {
-    "version": "2.3.83",
-    "notes": "Nuevos canales de deportes · Deportes carga en unos 5 segundos · Recomendadas hoy bajo el banner · Buscador en Deportes · Audios por separado bajo cada Fuente · Correcciones y mejoras menores"
+    "version": "2.3.87",
+    "notes": "• Previa con pausa, barra de avance y adelantar manteniendo apretado\n• Calidad visible junto a la barra, sin tapar los subtítulos\n• Recuperación más rápida cuando se pierde la señal en vivo\n• Correcciones y mejoras menores"
   },
   "kodi": {
     "version": "1.2.7",
