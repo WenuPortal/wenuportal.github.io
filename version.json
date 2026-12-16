@@ -1,20 +1,20 @@
 {
-  "version": "2.4.16",
-  "releaseDate": "08/12/2026",
-  "changelog": "• Nuevos canales de deportes cargan en unos 5 segundos\n• Adelantar una película ya no la reinicia\n• Rutas de deportes verificadas antes de reproducir\n• Correcciones y mejoras menores",
-  "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.16/WenuTV-Android.apk",
+  "version": "2.4.17",
+  "releaseDate": "16/12/2026",
+  "changelog": "• Nuevos canales de deportes\n• App mucho más liviana: de 74 a 26 MB\n• Temas automáticos según la fecha\n• Vivo más cerca del directo\n• Continuar en el minuto guardado\n• Calidad fuera del menú de audio\n• Compartir WenuTV con QR al grupo oficial\n• Android Auto estacionado\n• Correcciones y mejoras menores",
+  "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.17/WenuTV-Android.apk",
   "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.87/WenuTV-TV-LG.ipk",
   "apk": {
-    "version": "2.4.16",
-    "code": 310,
-    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.16/WenuTV-Android.apk",
-    "notes": "• Nuevos canales de deportes cargan en unos 5 segundos\n• Adelantar una película ya no la reinicia\n• Rutas de deportes verificadas antes de reproducir\n• Correcciones y mejoras menores"
+    "version": "2.4.17",
+    "code": 333,
+    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.17/WenuTV-Android.apk",
+    "notes": "• Nuevos canales de deportes\n• App mucho más liviana: de 74 a 26 MB\n• Temas automáticos según la fecha\n• Vivo más cerca del directo\n• Continuar en el minuto guardado\n• Calidad fuera del menú de audio\n• Compartir WenuTV con QR al grupo oficial\n• Android Auto estacionado\n• Correcciones y mejoras menores"
   },
   "apk32": {
-    "version": "2.4.16",
-    "code": 311,
-    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.16/WenuTV-Android-TV.apk",
-    "notes": "• Nuevos canales de deportes cargan en unos 5 segundos\n• Adelantar una película ya no la reinicia\n• Rutas de deportes verificadas antes de reproducir\n• Correcciones y mejoras menores"
+    "version": "2.4.17",
+    "code": 334,
+    "url": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.17/WenuTV-Android-TV.apk",
+    "notes": "• Nuevos canales de deportes\n• App mucho más liviana: de 74 a 26 MB\n• Temas automáticos según la fecha\n• Vivo más cerca del directo\n• Continuar en el minuto guardado\n• Calidad fuera del menú de audio\n• Compartir WenuTV con QR al grupo oficial\n• Android Auto estacionado\n• Correcciones y mejoras menores"
   },
   "tv": {
     "version": "2.3.87",
@@ -24,5 +24,5 @@
     "version": "1.2.7",
     "notes": "• Nuevos canales de deportes: se acepta el certificado de la señal\n• Portadas verticales en las novedades de Destacados y Películas\n• Correcciones y mejoras menores"
   },
-  "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.16/WenuTV-Android-TV.apk"
+  "apkUrl32": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.17/WenuTV-Android-TV.apk"
 }
