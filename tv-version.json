@@ -1,8 +1,8 @@
 {
-  "changelog": "• Previa con pausa, barra de avance y adelantar manteniendo apretado\n• Calidad visible junto a la barra, sin tapar los subtítulos\n• Recuperación más rápida cuando se pierde la señal en vivo\n• Correcciones y mejoras menores",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.87/WenuTV-TV-LG.ipk",
-  "releaseDate": "08/12/2026",
-  "sha256": "8d4a199e5077ebb365fb318b64f05250703aad1b0b9a75eac2edb1030975c48a",
-  "size": 6363378,
-  "version": "2.3.87"
+  "changelog": "• Vivo más estable, sin pegarse ni volver atrás\n• Recién agregadas con su fecha\n• Historial y avance entre equipos con tu cuenta\n• Temas por fecha\n• Nuevos canales de deportes\n• Banner que rota en Series, Anime, Novelas y Kids\n• Tarjetas con Serie o Película y puntuación\n• Ficha y previa como el celular\n• Fuente 2 y Fuente 3 para películas\n• Descargas con subtítulos\n• Teclado completo con símbolos\n• Correcciones y mejoras menores",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.88/WenuTV-TV-LG.ipk",
+  "releaseDate": "24/12/2026",
+  "sha256": "4e519ef33f35ed3907b1a6685b135f038523f2803623bc02c7faf1ae2b89e097",
+  "size": 6585702,
+  "version": "2.3.88"
 }

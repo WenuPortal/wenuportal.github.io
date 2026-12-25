@@ -3,7 +3,7 @@
   "releaseDate": "23/12/2026",
   "changelog": "• App mucho más liviana: cerca de 6 MB\n• Ficha con sinopsis y datos más rápidos\n• Recién agregadas con su fecha\n• Historial y avance entre equipos con tu cuenta\n• Tema de la fecha también en Ajustes\n• TV Box: recorrido con el control más claro y ágil\n• Subtítulos de la previa más chicos\n• Correcciones y mejoras menores",
   "apkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/v2.4.18/WenuTV-Android.apk",
-  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.87/WenuTV-TV-LG.ipk",
+  "ipkUrl": "https://github.com/WenuPortal/WenuTV/releases/download/tv-v2.3.88/WenuTV-TV-LG.ipk",
   "apk": {
     "version": "2.4.18",
     "code": 444,
@@ -17,8 +17,8 @@
     "notes": "• App mucho más liviana: cerca de 6 MB\n• Ficha con sinopsis y datos más rápidos\n• Recién agregadas con su fecha\n• Historial y avance entre equipos con tu cuenta\n• Tema de la fecha también en Ajustes\n• TV Box: recorrido con el control más claro y ágil\n• Subtítulos de la previa más chicos\n• Correcciones y mejoras menores"
   },
   "tv": {
-    "version": "2.3.87",
-    "notes": "• Previa con pausa, barra de avance y adelantar manteniendo apretado\n• Calidad visible junto a la barra, sin tapar los subtítulos\n• Recuperación más rápida cuando se pierde la señal en vivo\n• Correcciones y mejoras menores"
+    "version": "2.3.88",
+    "notes": "• Vivo más estable, sin pegarse ni volver atrás\n• Recién agregadas con su fecha\n• Historial y avance entre equipos con tu cuenta\n• Temas por fecha\n• Nuevos canales de deportes\n• Banner que rota en Series, Anime, Novelas y Kids\n• Tarjetas con Serie o Película y puntuación\n• Ficha y previa como el celular\n• Fuente 2 y Fuente 3 para películas\n• Descargas con subtítulos\n• Teclado completo con símbolos\n• Correcciones y mejoras menores"
   },
   "kodi": {
     "version": "1.2.7",
